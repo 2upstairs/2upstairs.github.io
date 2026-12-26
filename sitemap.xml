@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  2층에안경 삼산본점 사이트맵
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://2upstairs.github.io/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/hero-banner.png</image:loc>
+      <image:title>2층에안경 삼산본점 — 편안한 시야, 얼굴에 딱 맞는 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/frame-01.jpg</image:loc>
+      <image:title>미치코런던 블랙 메탈 얼큰 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/frame-02.jpg</image:loc>
+      <image:title>브라이어 액티브 br-246 (56) 그레이 얼큰 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/frame-03.jpg</image:loc>
+      <image:title>미치코런던 네이비 메탈 얼큰 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/frame-04.jpg</image:loc>
+      <image:title>브라이어 액티브 br-246 (56) 블랙 얼큰 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/frame-05.jpg</image:loc>
+      <image:title>브라이어 A3821 c.4 투브릿지 블랙 콤비 얼큰 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/frame-06.jpg</image:loc>
+      <image:title>브라이어 액티브 br-235 (56) 블랙 얼큰 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/frame-07.jpg</image:loc>
+      <image:title>미치코런던 스포츠 브라운 얼큰 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/frame-08.jpg</image:loc>
+      <image:title>브라이어 액티브 br-235 (56) 스모크 그레이/레드 얼큰 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/frame-09.jpg</image:loc>
+      <image:title>웨이브온 슬림 블랙 메탈 얼큰 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/frame-10.jpg</image:loc>
+      <image:title>미치코런던 스포츠 블랙 반무테 얼큰 안경</image:title>
+    </image:image>
+  </url>
+</urlset>
