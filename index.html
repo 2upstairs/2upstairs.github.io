@@ -490,7 +490,7 @@
       margin-bottom: 22px; transition: transform 0.22s, box-shadow 0.22s, border-color 0.22s;
     }
     .theme-featured:hover { transform: translateY(-4px); border-color: var(--yellow); box-shadow: 0 24px 48px rgba(27, 42, 91, 0.18); }
-    .themes-featured-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-bottom: 22px; }
+    .themes-featured-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 22px; }
     .themes-featured-grid .theme-featured { grid-template-columns: 1fr; margin-bottom: 0; }
     .themes-featured-grid .theme-featured-media { min-height: 0; aspect-ratio: 16 / 11; }
     .themes-featured-grid .theme-featured-body { padding: 26px 28px 30px; justify-content: flex-start; }
@@ -738,6 +738,7 @@
     @media (max-width: 1080px) {
       .facts-grid { grid-template-columns: repeat(2, 1fr); }
       .strength-grid { grid-template-columns: repeat(2, 1fr); }
+      .themes-featured-grid .theme-featured-body { padding: 22px 22px 26px; }
       .theme-featured-body { padding: 30px 32px; }
       .products-grid { grid-template-columns: repeat(2, 1fr); }
     }
@@ -997,7 +998,7 @@
         <a class="theme-featured theme-featured--combi" href="posts/lightweight-combi-7.html" aria-label="테마 02. 초경량 콤비 안경 추천 7종 — 테마 전체 보기 (7종)">
           <div class="theme-featured-media">
             <img src="images/theme-combi.jpg" alt="초경량 콤비 안경 추천 7종 — 코눌림 덜한 β-티타늄·아세테이트 콤비 프레임 대표 썸네일" width="1024" height="1024" />
-            <span class="theme-badge theme-badge--theme">테마 02 · 신규</span>
+            <span class="theme-badge theme-badge--theme">테마 02 · 콤비</span>
             <span class="theme-badge theme-badge--count">사진 7장</span>
           </div>
           <div class="theme-featured-body">
@@ -1013,13 +1014,34 @@
             <span class="theme-cta">테마 전체 보기 (7종) →</span>
           </div>
         </a>
+
+        <!-- 대표 테마 03 — 스타일 좋은 나인어코드 뿔테 6종 -->
+        <a class="theme-featured theme-featured--horn" href="posts/nine-accord-6.html" aria-label="테마 03. 스타일 좋은 나인어코드 뿔테 6종 — 테마 전체 보기 (6종)">
+          <div class="theme-featured-media">
+            <img src="images/theme-hornrim.jpg" alt="스타일 좋은 나인어코드 뿔테 6종 — NINE ACCORD 뿔테 프레임 대표 썸네일" width="1024" height="1024" loading="lazy" />
+            <span class="theme-badge theme-badge--theme">테마 03 · 신규</span>
+            <span class="theme-badge theme-badge--count">6종 · 원본 13컷</span>
+          </div>
+          <div class="theme-featured-body">
+            <p class="theme-kicker">NINE ACCORD HORN</p>
+            <h3>스타일 좋은 나인어코드 뿔테 6종</h3>
+            <p class="theme-summary">클래식 뿔테에 스타일을 더한 — NINE ACCORD(나인어코드) 뿔테·콤비 프레임 6종 (Horn TED·Horn ELISA·Union GABEE)</p>
+            <ul class="theme-points" aria-label="테마 03 구성">
+              <li>Horn TED 2종</li>
+              <li>Horn ELISA 3종</li>
+              <li>Union GABEE 1종</li>
+              <li>개별 원본 13컷 확대</li>
+            </ul>
+            <span class="theme-cta">테마 전체 보기 (6종) →</span>
+          </div>
+        </a>
         </div>
 
         <!-- 연결된 네이버 블로그 테마 카드 -->
         <div class="themes-more">
           <a class="theme-card theme-card--nudge" href="https://blog.naver.com/2upstairs/223085726182" target="_blank" rel="noopener">
             <div class="theme-card-cover" aria-hidden="true">
-              <span class="theme-cover-code">NUDGE · THEME 03</span>
+              <span class="theme-cover-code">NUDGE · THEME 04</span>
               <span class="theme-cover-title">TO BRIDGE<br />SPECIAL</span>
               <span class="theme-cover-icon">
                 <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="19" cy="38" r="11"/><circle cx="45" cy="38" r="11"/><path d="M30 38c1.5-3 4-3 5.5 0"/><path d="M8 30l5-8h8M56 30l-5-8h-8"/></svg>
@@ -1027,7 +1049,7 @@
             </div>
             <div class="theme-card-body">
               <div class="theme-card-badges">
-                <span class="theme-badge theme-badge--theme">테마 03 · 블로그</span>
+                <span class="theme-badge theme-badge--theme">테마 04 · 블로그</span>
                 <span class="theme-badge theme-badge--count">네이버 블로그</span>
               </div>
               <h3>넛지 투 브릿지 스페셜~</h3>
@@ -1038,7 +1060,7 @@
 
           <a class="theme-card theme-card--goggle" href="https://blog.naver.com/2upstairs/223079335411" target="_blank" rel="noopener">
             <div class="theme-card-cover" aria-hidden="true">
-              <span class="theme-cover-code">K-SWISS · THEME 04</span>
+              <span class="theme-cover-code">K-SWISS · THEME 05</span>
               <span class="theme-cover-title">SPORTS<br />GOGGLE</span>
               <span class="theme-cover-icon">
                 <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 32c4-10 14-14 26-14s22 4 26 14"/><path d="M8 32c2 9 9 13 15 13s9-5 9-9c0-4-3-6-3-6H19c-5 0-8 3-8 3s-3-1-3-1z"/><path d="M56 32c-2 9-9 13-15 13s-9-5-9-9c0-4 3-6 3-6h16c5 0 8 3 8 3s3-1 3-1z"/></svg>
@@ -1046,7 +1068,7 @@
             </div>
             <div class="theme-card-body">
               <div class="theme-card-badges">
-                <span class="theme-badge theme-badge--theme">테마 04 · 블로그</span>
+                <span class="theme-badge theme-badge--theme">테마 05 · 블로그</span>
                 <span class="theme-badge theme-badge--count">네이버 블로그</span>
               </div>
               <h3>K-SWISS 스포츠 고글(오클리 스타일)</h3>

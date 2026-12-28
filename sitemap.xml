@@ -4,12 +4,13 @@
   - 홈(테마별 컬렉션): https://2upstairs.github.io/
   - 테마 01 상세(얼큰 안경 추천 10종): https://2upstairs.github.io/posts/bigsize-10.html
   - 테마 02 상세(초경량 콤비 안경 추천 7종): https://2upstairs.github.io/posts/lightweight-combi-7.html
+  - 테마 03 상세(스타일 좋은 나인어코드 뿔테 6종): https://2upstairs.github.io/posts/nine-accord-6.html
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://2upstairs.github.io/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -23,6 +24,10 @@
     <image:image>
       <image:loc>https://2upstairs.github.io/images/theme-combi.jpg</image:loc>
       <image:title>초경량 콤비 안경 추천 7종 — 코눌림 덜한 β-티타늄·아세테이트</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/theme-hornrim.jpg</image:loc>
+      <image:title>스타일 좋은 나인어코드 뿔테 6종 — NINE ACCORD 뿔테 프레임</image:title>
     </image:image>
     <image:image>
       <image:loc>https://2upstairs.github.io/images/frame-01.jpg</image:loc>
@@ -151,6 +156,92 @@
     <image:image>
       <image:loc>https://2upstairs.github.io/images/combi-07.jpg</image:loc>
       <image:title>WAVEON Signature GOAT 누드 피치 풀림 골드 템플 β-티타늄 안경</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://2upstairs.github.io/posts/nine-accord-6.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/theme-hornrim.jpg</image:loc>
+      <image:title>스타일 좋은 나인어코드 뿔테 6종 대표 썸네일</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-01.jpg</image:loc>
+      <image:title>NINE ACCORD Horn TED C.02 데미 버건디 브라운 뿔테 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-02.jpg</image:loc>
+      <image:title>NINE ACCORD Horn TED C.01 블랙 뿔테 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-03.jpg</image:loc>
+      <image:title>NINE ACCORD Horn ELISA C.04 투명 골드 뿔테 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-04.jpg</image:loc>
+      <image:title>NINE ACCORD Horn ELISA C.02 쿨 그레이 투명 뿔테 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-05.jpg</image:loc>
+      <image:title>NINE ACCORD Horn ELISA S C.03 데미 레드 브라운 뿔테 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-06.jpg</image:loc>
+      <image:title>NINE ACCORD Union GABEE C.03 투명 실버 β-티타늄 콤비 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-01-front.jpg</image:loc>
+      <image:title>Horn TED C.02 데미 버건디 브라운 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-01-side.jpg</image:loc>
+      <image:title>Horn TED C.02 데미 버건디 브라운 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-02-front.jpg</image:loc>
+      <image:title>Horn TED C.01 블랙 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-02-side.jpg</image:loc>
+      <image:title>Horn TED C.01 블랙 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-03-front.jpg</image:loc>
+      <image:title>Horn ELISA C.04 투명 골드 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-03-side.jpg</image:loc>
+      <image:title>Horn ELISA C.04 투명 골드 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-04-front.jpg</image:loc>
+      <image:title>Horn ELISA C.02 쿨 그레이 투명 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-04-side.jpg</image:loc>
+      <image:title>Horn ELISA C.02 쿨 그레이 투명 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-04-detail.jpg</image:loc>
+      <image:title>Horn ELISA C.02 코받침 NINE ACCORD 각인 디테일</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-05-front.jpg</image:loc>
+      <image:title>Horn ELISA S C.03 데미 레드 브라운 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-05-side.jpg</image:loc>
+      <image:title>Horn ELISA S C.03 데미 레드 브라운 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-06-front.jpg</image:loc>
+      <image:title>Union GABEE C.03 투명 실버 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/horn-06-side.jpg</image:loc>
+      <image:title>Union GABEE C.03 투명 실버 측면</image:title>
     </image:image>
   </url>
 </urlset>
