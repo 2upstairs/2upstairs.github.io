@@ -65,8 +65,8 @@
         "@id": "https://2upstairs.github.io/posts/lightweight-combi-7.html"
       },
       "author": {
-        "@type": "Organization",
-        "name": "2층에안경 삼산본점",
+        "@type": "Person",
+        "name": "투업이 (2층에안경 삼산본점)",
         "url": "https://2upstairs.github.io/"
       },
       "publisher": {
@@ -295,6 +295,32 @@
     .post-hero h1 .plus { color: var(--red); }
     .post-lead { font-size: 1.04rem; color: #2A3554; margin-bottom: 14px; max-width: 600px; }
     .post-greeting { font-size: 0.96rem; color: #2A3554; margin-bottom: 20px; max-width: 600px; }
+    .hero-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .up-series-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--navy); color: var(--yellow); border: 1.5px solid var(--navy);
+      font-size: 0.8rem; font-weight: 900; letter-spacing: 0.01em;
+      padding: 5px 11px; border-radius: 9px; white-space: nowrap; cursor: default;
+    }
+    .up-series-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--yellow); }
+    .up-note {
+      margin-top: 22px; background: #FFF9D6; border: 1.5px solid #E6C200;
+      border-left: 6px solid var(--yellow); border-radius: 18px;
+      padding: 22px 26px; box-shadow: var(--shadow-sm);
+    }
+    .up-note-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 9px; }
+    .up-note-tag {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--navy); color: var(--yellow); font-size: 0.8rem; font-weight: 900;
+      padding: 5px 11px; border-radius: 8px; letter-spacing: 0.02em;
+    }
+    .up-note-tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--red); }
+    .up-note-record {
+      display: inline-flex; align-items: center; font-size: 0.76rem; font-weight: 900;
+      color: var(--navy); background: var(--yellow); border: 1px solid #E6C200;
+      padding: 4px 9px; border-radius: 8px;
+    }
+    .up-note p { color: #263150; font-size: 0.96rem; line-height: 1.78; margin: 0; }
     .post-meta { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
     .post-meta li {
       display: inline-flex; align-items: center; gap: 7px;
@@ -653,10 +679,13 @@
     <section class="post-hero" aria-labelledby="post-title">
       <div class="wrap post-hero-grid">
         <div class="post-hero-copy">
-          <p class="kicker"><span class="dot" aria-hidden="true"></span>THEME 02 · LIGHTWEIGHT COMBI · 신규</p>
+          <div class="hero-tags">
+            <span class="up-series-badge">투업이 기록 #02</span>
+            <p class="kicker"><span class="dot" aria-hidden="true"></span>THEME 02 · LIGHTWEIGHT COMBI · 신규</p>
+          </div>
           <h1 id="post-title">초경량 콤비 안경 추천 7종</h1>
           <p class="post-lead">부평 삼산동에서 '2층에안경'을 운영하며, 무겁고 코가 눌리는 안경 때문에 고민이셨던 분들을 위해 β-티타늄·아세테이트 콤비 프레임 7종을 한자리에 모아 봤어요.</p>
-          <p class="post-greeting">안녕하세요~ 2층에안경입니다 ㅎ<br />“안경이 무거워서 금방 내려와요...”, “코가 눌려서 자국이 남아요” 하면서 찾아오시는 분들 정말 많으시죠~~ 오늘은 그런 분들을 위해 초경량 콤비 안경 추천 7종을 사진과 함께 한꺼번에 보여드릴게요~~</p>
+          <p class="post-greeting">안경이 무겁게 느껴지고 코가 눌려서 자국 남는 게 고민이셨죠?<br />또 안경 고르기 어렵죠? 투업이가 가볍고 산뜻한 콤비 안경 7종만 쏙 추려 왔어요!<br />“안경이 무거워서 금방 내려와요...”, “코가 눌려서 자국이 남아요” 하셨던 분들께 딱 맞는 테를 이번 기록에 담아 봤어요~</p>
           <ul class="post-meta" aria-label="글 정보">
             <li>발행일 2026년 12월 27일</li>
             <li>사진 7장</li>
@@ -838,6 +867,13 @@
             <a href="https://blog.naver.com/2upstairs/223085726182" target="_blank" rel="noopener">넛지 투 브릿지 스페셜~ <span>블로그 글 보기 ↗</span></a>
             <a href="https://blog.naver.com/2upstairs/223079335411" target="_blank" rel="noopener">K-SWISS 스포츠 고글(오클리 스타일) <span>블로그 글 보기 ↗</span></a>
           </div>
+        </div>
+        <div class="up-note" aria-label="투업이 한마디">
+          <div class="up-note-head">
+            <span class="up-note-tag">투업이 한마디</span>
+            <span class="up-note-record">투업이 기록 #02</span>
+          </div>
+          <p>코에 눌린 자국이 남을 만큼 무거운 안경은 이제 놓아 주셔도 돼요! 가벼운 콤비 테는 하루 종일 써도 산뜻한 게 참 좋더라고요. 투업이가 고른 7종 중 마음에 드는 게 있으면, 코받침 위치만 매장에서 살짝 맞춰도 훨씬 편해져요. 다음 기록에서 또 만나요~</p>
         </div>
       </div>
     </section>

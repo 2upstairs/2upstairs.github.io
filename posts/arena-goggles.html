@@ -67,8 +67,8 @@
         "@id": "https://2upstairs.github.io/posts/arena-goggles.html"
       },
       "author": {
-        "@type": "Organization",
-        "name": "2층에안경 삼산본점",
+        "@type": "Person",
+        "name": "투업이 (2층에안경 삼산본점)",
         "url": "https://2upstairs.github.io/"
       },
       "publisher": {
@@ -299,6 +299,32 @@
     .post-hero h1 .plus { color: var(--red); }
     .post-lead { font-size: 1.04rem; color: #2A3554; margin-bottom: 14px; max-width: 600px; }
     .post-greeting { font-size: 0.96rem; color: #2A3554; margin-bottom: 20px; max-width: 600px; }
+    .hero-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .up-series-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--navy); color: var(--yellow); border: 1.5px solid var(--navy);
+      font-size: 0.8rem; font-weight: 900; letter-spacing: 0.01em;
+      padding: 5px 11px; border-radius: 9px; white-space: nowrap; cursor: default;
+    }
+    .up-series-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--yellow); }
+    .up-note {
+      margin-top: 22px; background: #FFF9D6; border: 1.5px solid #E6C200;
+      border-left: 6px solid var(--yellow); border-radius: 18px;
+      padding: 22px 26px; box-shadow: var(--shadow-sm);
+    }
+    .up-note-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 9px; }
+    .up-note-tag {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--navy); color: var(--yellow); font-size: 0.8rem; font-weight: 900;
+      padding: 5px 11px; border-radius: 8px; letter-spacing: 0.02em;
+    }
+    .up-note-tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--red); }
+    .up-note-record {
+      display: inline-flex; align-items: center; font-size: 0.76rem; font-weight: 900;
+      color: var(--navy); background: var(--yellow); border: 1px solid #E6C200;
+      padding: 4px 9px; border-radius: 8px;
+    }
+    .up-note p { color: #263150; font-size: 0.96rem; line-height: 1.78; margin: 0; }
     .post-meta { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
     .post-meta li {
       display: inline-flex; align-items: center; gap: 7px;
@@ -678,10 +704,13 @@
     <section class="post-hero" aria-labelledby="post-title">
       <div class="wrap post-hero-grid">
         <div class="post-hero-copy">
-          <p class="kicker"><span class="dot" aria-hidden="true"></span>THEME 04 · ARENA OPTICAL GOGGLES · 신규</p>
+          <div class="hero-tags">
+            <span class="up-series-badge">투업이 기록 #04</span>
+            <p class="kicker"><span class="dot" aria-hidden="true"></span>THEME 04 · ARENA OPTICAL GOGGLES · 신규</p>
+          </div>
           <h1 id="post-title">아레나 도수 수경 전문 판매점 · 스노클링 마스크까지</h1>
           <p class="post-lead">부평 삼산동 '2층에안경'에서 아레나(arena) 도수 수경과 도수 스노클링 마스크를 준비했어요. 물속에서도 또렷하게 보이도록 시력에 맞게 좌우 도수를 맞춰 드립니다.</p>
-          <p class="post-greeting">안녕하세요~ 2층에안경입니다 ㅎ<br />“수영장에서 안경 없이 잘 안 보여요”, “스노클링할 때 물속이 흐릿해요” 하셨던 분들을 위해 아레나 re:non 도수 수경과 도수 스노클링 마스크를 사진으로 보여드릴게요~~</p>
+          <p class="post-greeting">수영장에서 안경 없이 잘 안 보여서 아쉬우셨죠?<br />또 안경 고르기 어렵죠? 투업이가 물속에서도 또렷하게 보이는 아레나 도수 수경과 도수 스노클링 마스크를 챙겨 왔어요!<br />“물속이 흐릿해요”, “스노클링할 때 도수가 필요해요” 하셨던 분들, 이번 기록에서 꼼꼼히 살펴보세요~</p>
           <ul class="post-meta" aria-label="글 정보">
             <li>발행일 2026년 12월 29일</li>
             <li>2가지 제품군 · 사진 9컷</li>
@@ -900,6 +929,13 @@
             <a href="lightweight-combi-7.html">초경량 콤비 안경 추천 7종 <span>테마 02 보기 →</span></a>
             <a href="nine-accord-6.html">스타일 좋은 나인어코드 뿔테 6종 <span>테마 03 보기 →</span></a>
           </div>
+        </div>
+        <div class="up-note" aria-label="투업이 한마디">
+          <div class="up-note-head">
+            <span class="up-note-tag">투업이 한마디</span>
+            <span class="up-note-record">투업이 기록 #04</span>
+          </div>
+          <p>물속에서 안경 없이 흐릿하게 보이면 수영도 스노클링도 재미가 절반이잖아요. 아레나 도수 수경은 김서림 방지까지 있어서 매일 수영하는 분들께 특히 반응이 좋아요! 투업이가 챙긴 4가지 도수와 스노클링 마스크, 매장에서 직접 눈에 맞춰 드릴게요. 다음 기록에서도 또 만나요~</p>
         </div>
       </div>
     </section>

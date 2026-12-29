@@ -68,8 +68,8 @@
         "@id": "https://2upstairs.github.io/posts/bigsize-10.html"
       },
       "author": {
-        "@type": "Organization",
-        "name": "2층에안경 삼산본점",
+        "@type": "Person",
+        "name": "투업이 (2층에안경 삼산본점)",
         "url": "https://2upstairs.github.io/"
       },
       "publisher": {
@@ -313,6 +313,32 @@
     .post-hero h1 .plus { color: var(--red); }
     .post-lead { font-size: 1.04rem; color: #2A3554; margin-bottom: 14px; max-width: 600px; }
     .post-greeting { font-size: 0.96rem; color: #2A3554; margin-bottom: 20px; max-width: 600px; }
+    .hero-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .up-series-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--navy); color: var(--yellow); border: 1.5px solid var(--navy);
+      font-size: 0.8rem; font-weight: 900; letter-spacing: 0.01em;
+      padding: 5px 11px; border-radius: 9px; white-space: nowrap; cursor: default;
+    }
+    .up-series-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--yellow); }
+    .up-note {
+      margin-top: 22px; background: #FFF9D6; border: 1.5px solid #E6C200;
+      border-left: 6px solid var(--yellow); border-radius: 18px;
+      padding: 22px 26px; box-shadow: var(--shadow-sm);
+    }
+    .up-note-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 9px; }
+    .up-note-tag {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--navy); color: var(--yellow); font-size: 0.8rem; font-weight: 900;
+      padding: 5px 11px; border-radius: 8px; letter-spacing: 0.02em;
+    }
+    .up-note-tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--red); }
+    .up-note-record {
+      display: inline-flex; align-items: center; font-size: 0.76rem; font-weight: 900;
+      color: var(--navy); background: var(--yellow); border: 1px solid #E6C200;
+      padding: 4px 9px; border-radius: 8px;
+    }
+    .up-note p { color: #263150; font-size: 0.96rem; line-height: 1.78; margin: 0; }
     .post-meta { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
     .post-meta li {
       display: inline-flex; align-items: center; gap: 7px;
@@ -671,10 +697,13 @@
     <section class="post-hero" aria-labelledby="post-title">
       <div class="wrap post-hero-grid">
         <div class="post-hero-copy">
-          <p class="kicker"><span class="dot" aria-hidden="true"></span>THEME 01 · BIG SIZE FRAMES · 인기</p>
+          <div class="hero-tags">
+            <span class="up-series-badge">투업이 기록 #01</span>
+            <p class="kicker"><span class="dot" aria-hidden="true"></span>THEME 01 · BIG SIZE FRAMES · 인기</p>
+          </div>
           <h1 id="post-title">얼큰 안경 추천 10종 <span class="plus">+</span> 고르는 기준 3가지</h1>
           <p class="post-lead">부평 삼산동에서 '2층에안경'을 운영하며 큰 얼굴형·넓은 두상 때문에 관자놀이가 늘 눌리던 분들께 직접 피팅해 드려 온 기준으로, 쓰기 편한 빅사이즈 프레임 10종을 한자리에 모아 봤어요.</p>
-          <p class="post-greeting">안녕하세요~ 2층에안경입니다 ㅎ<br />“마음에 드는 테는 다 작아요...”, “조금만 쓰면 옆머리가 욱신거려요” 하면서 찾아오시는 분들 정말 많으시죠~~ 오늘은 그런 분들을 위해 얼큰 안경 추천 10종을 사진과 함께 한꺼번에 보여드릴게요~~</p>
+          <p class="post-greeting">얼굴 크다고 포기하지 마세요! 또 안경 고르기 어렵죠?<br />투업이가 2층에안경 매장에서 반응 좋았던 빅사이즈 10개만 쏙 골라 왔어요!<br />“마음에 드는 테는 다 작아요...”, “조금만 쓰면 옆머리가 욱신거려요” 하셨던 분들, 이번 기록에서 편한 테 꼭 찾아가세요~</p>
           <ul class="post-meta" aria-label="글 정보">
             <li>발행일 2026년 12월 26일</li>
             <li>사진 10장</li>
@@ -898,6 +927,13 @@
             <a href="https://blog.naver.com/2upstairs/223085726182" target="_blank" rel="noopener">넛지 투 브릿지 스페셜~ <span>블로그 글 보기 ↗</span></a>
             <a href="https://blog.naver.com/2upstairs/223079335411" target="_blank" rel="noopener">K-SWISS 스포츠 고글(오클리 스타일) <span>블로그 글 보기 ↗</span></a>
           </div>
+        </div>
+        <div class="up-note" aria-label="투업이 한마디">
+          <div class="up-note-head">
+            <span class="up-note-tag">투업이 한마디</span>
+            <span class="up-note-record">투업이 기록 #01</span>
+          </div>
+          <p>투업이 생각에, 얼굴이 큰 건 안경 고를 때 오히려 매력 포인트가 많은 거예요. 크게 써도 어색하지 않은 테가 많으니까, 마음에 드는 테가 있다면 ‘이거 내 얼굴에 되겠지?’ 하고 망설이지 말고 매장에서 직접 써 보세요! 다음 기록에서도 2층에안경의 재미있는 안경 이야기로 또 만나요~</p>
         </div>
       </div>
     </section>
