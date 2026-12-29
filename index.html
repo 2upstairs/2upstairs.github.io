@@ -515,6 +515,26 @@
     .theme-featured-media .theme-badge--count { right: 16px; top: 16px; }
     .theme-featured-body { padding: 38px 42px; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
     .theme-kicker { font-size: 0.76rem; font-weight: 900; letter-spacing: 0.18em; color: var(--red); }
+    .theme-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .theme-note-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--yellow); color: var(--navy); border: 1.5px solid #E6C200;
+      font-size: 0.78rem; font-weight: 900; letter-spacing: 0.01em;
+      padding: 5px 10px; border-radius: 9px; white-space: nowrap; cursor: default;
+      box-shadow: 0 3px 8px rgba(230, 194, 0, 0.22);
+    }
+    .theme-note-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--red); }
+    .themes-note {
+      margin: 18px auto 0; padding: 0 4px;
+      font-size: 0.95rem; color: #2A3554; font-weight: 700; line-height: 1.75;
+    }
+    .themes-note .note-pill {
+      display: inline-flex; align-items: center; gap: 6px; vertical-align: middle;
+      margin-right: 6px; background: var(--yellow); color: var(--navy); border: 1.5px solid #E6C200;
+      font-size: 0.8rem; font-weight: 900; padding: 5px 11px; border-radius: 9px; white-space: nowrap;
+      box-shadow: 0 3px 8px rgba(230, 194, 0, 0.25);
+    }
+    .themes-note .note-pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--red); }
     .theme-featured-body h3 { font-size: clamp(1.5rem, 2.8vw, 2.12rem); line-height: 1.24; color: var(--navy); letter-spacing: -0.03em; }
     .theme-summary { font-size: 1.01rem; color: #2A3554; }
     .theme-points { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
@@ -972,6 +992,7 @@
           <p class="kicker"><span class="dot" aria-hidden="true"></span>THEME COLLECTION · 테마 컬렉션</p>
           <h2 class="section-title" id="themes-title">테마별로 골라 보는 안경 컬렉션</h2>
           <p class="section-lead">사진이 많은 안경 이야기는 테마별로 묶어 한 편의 매거진처럼 정리했습니다. 카드를 누르면 전용 페이지에서 안경 사진을 크게 확대하며 천천히 둘러보실 수 있어요.</p>
+          <p class="themes-note"><span class="note-pill">투업이의 안경 노트</span> 매장에서 직접 보고 만져 본 투업이가 “또 안경 고르기 어렵죠? 제가 추렸어요!” 하고 한 편씩 골라 정리한 안경 노트예요.</p>
         </div>
 
         <div class="themes-featured-grid">
@@ -983,7 +1004,7 @@
             <span class="theme-badge theme-badge--count">사진 9컷</span>
           </div>
           <div class="theme-featured-body">
-            <p class="theme-kicker">ARENA OPTICAL GOGGLES</p>
+            <div class="theme-tags"><span class="theme-note-badge">투업이 기록 #04</span><p class="theme-kicker">ARENA OPTICAL GOGGLES</p></div>
             <h3>아레나 도수 수경 전문 판매점 · 스노클링 마스크까지</h3>
             <p class="theme-summary">물속에서도 또렷하게 — 아레나 re:non 김서림 방지 도수 수경 4가지 도수 + 좌우 도수 분리 도수 스노클링 다이빙 마스크 세트</p>
             <ul class="theme-points" aria-label="테마 04 구성">
@@ -1004,7 +1025,7 @@
             <span class="theme-badge theme-badge--count">6종 · 원본 13컷</span>
           </div>
           <div class="theme-featured-body">
-            <p class="theme-kicker">NINE ACCORD HORN</p>
+            <div class="theme-tags"><span class="theme-note-badge">투업이 기록 #03</span><p class="theme-kicker">NINE ACCORD HORN</p></div>
             <h3>스타일 좋은 나인어코드 뿔테 6종</h3>
             <p class="theme-summary">클래식 뿔테에 스타일을 더한 — NINE ACCORD(나인어코드) 뿔테·콤비 프레임 6종 (Horn TED·Horn ELISA·Union GABEE)</p>
             <ul class="theme-points" aria-label="테마 03 구성">
@@ -1025,7 +1046,7 @@
             <span class="theme-badge theme-badge--count">사진 7장</span>
           </div>
           <div class="theme-featured-body">
-            <p class="theme-kicker">LIGHTWEIGHT COMBI</p>
+            <div class="theme-tags"><span class="theme-note-badge">투업이 기록 #02</span><p class="theme-kicker">LIGHTWEIGHT COMBI</p></div>
             <h3>초경량 콤비 안경 추천 7종</h3>
             <p class="theme-summary">가볍고 코눌림 덜한 — β-티타늄·아세테이트 콤비 프레임 7종 (WAVEON·briar·SERGIO ARMANI)</p>
             <ul class="theme-points" aria-label="테마 02 구성">
@@ -1046,7 +1067,7 @@
             <span class="theme-badge theme-badge--count">사진 10장</span>
           </div>
           <div class="theme-featured-body">
-            <p class="theme-kicker">BIG SIZE FRAMES</p>
+            <div class="theme-tags"><span class="theme-note-badge">투업이 기록 #01</span><p class="theme-kicker">BIG SIZE FRAMES</p></div>
             <h3>얼큰 안경 추천 10종 + 고르는 기준 3가지</h3>
             <p class="theme-summary">큰 얼굴형·넓은 두상도 관자놀이 편안하게 — 미치코런던·브라이어·웨이브온 빅사이즈 라인업 10종</p>
             <ul class="theme-points" aria-label="테마 01 구성">
