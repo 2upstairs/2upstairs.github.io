@@ -5,12 +5,13 @@
   - 테마 01 상세(얼큰 안경 추천 10종): https://2upstairs.github.io/posts/bigsize-10.html
   - 테마 02 상세(초경량 콤비 안경 추천 7종): https://2upstairs.github.io/posts/lightweight-combi-7.html
   - 테마 03 상세(스타일 좋은 나인어코드 뿔테 6종): https://2upstairs.github.io/posts/nine-accord-6.html
+  - 테마 04 상세(아레나 도수 수경 전문 판매점 · 스노클링 마스크까지): https://2upstairs.github.io/posts/arena-goggles.html
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://2upstairs.github.io/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -24,6 +25,10 @@
     <image:image>
       <image:loc>https://2upstairs.github.io/images/theme-combi.jpg</image:loc>
       <image:title>초경량 콤비 안경 추천 7종 — 코눌림 덜한 β-티타늄·아세테이트</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/theme-arena.jpg</image:loc>
+      <image:title>아레나 도수 수경 전문 판매점 · 스노클링 마스크까지 — 2층에안경 삼산본점</image:title>
     </image:image>
     <image:image>
       <image:loc>https://2upstairs.github.io/images/theme-hornrim.jpg</image:loc>
@@ -242,6 +247,52 @@
     <image:image>
       <image:loc>https://2upstairs.github.io/images/horn-06-side.jpg</image:loc>
       <image:title>Union GABEE C.03 투명 실버 측면</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://2upstairs.github.io/posts/arena-goggles.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/theme-arena.jpg</image:loc>
+      <image:title>아레나 도수 수경 전문 판매점 · 스노클링 마스크까지 대표 썸네일</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/arena-01.jpg</image:loc>
+      <image:title>아레나 re:non 도수 수경 S-2.50 S-3.50 S-4.00 S-6.00 매장 진열</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/arena-02.jpg</image:loc>
+      <image:title>아레나 re:non 도수 수경 S-2.50 케이스 개봉</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/arena-03.jpg</image:loc>
+      <image:title>아레나 re:non 도수 수경 교체용 코받침 파츠와 설명서</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/snorkel-01.jpg</image:loc>
+      <image:title>도수 스노클링 다이빙 마스크 세트 전체 구성 (형광 옐로우·블랙)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/snorkel-02.jpg</image:loc>
+      <image:title>도수 스노클링 다이빙 마스크 전면 클로즈업</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/snorkel-03.jpg</image:loc>
+      <image:title>도수 스노클링 마스크 안쪽 좌우 도수 (-3.0 / -4.0)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/snorkel-04.jpg</image:loc>
+      <image:title>도수 스노클링 마스크 스노클 마우스피스</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/snorkel-05.jpg</image:loc>
+      <image:title>도수 스노클링 마스크 드라이 밸브 디테일</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/snorkel-06.jpg</image:loc>
+      <image:title>도수 스노클링 다이빙 마스크 세트 포장 및 구성품</image:title>
     </image:image>
   </url>
 </urlset>
