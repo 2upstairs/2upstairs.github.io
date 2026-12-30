@@ -6,12 +6,13 @@
   - 테마 02 상세(초경량 콤비 안경 추천 7종): https://2upstairs.github.io/posts/lightweight-combi-7.html
   - 테마 03 상세(스타일 좋은 나인어코드 뿔테 6종): https://2upstairs.github.io/posts/nine-accord-6.html
   - 테마 04 상세(아레나 도수 수경 전문 판매점 · 스노클링 마스크까지): https://2upstairs.github.io/posts/arena-goggles.html
+  - 테마 05 상세(단정하고 지적인 하금테 안경 7종): https://2upstairs.github.io/posts/browline-7.html
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://2upstairs.github.io/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -29,6 +30,10 @@
     <image:image>
       <image:loc>https://2upstairs.github.io/images/theme-arena.jpg</image:loc>
       <image:title>아레나 도수 수경 전문 판매점 · 스노클링 마스크까지 — 2층에안경 삼산본점</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/theme-browline.jpg</image:loc>
+      <image:title>단정하고 지적인 하금테 안경 7종 — 2층에안경 삼산본점</image:title>
     </image:image>
     <image:image>
       <image:loc>https://2upstairs.github.io/images/theme-hornrim.jpg</image:loc>
@@ -293,6 +298,72 @@
     <image:image>
       <image:loc>https://2upstairs.github.io/images/snorkel-06.jpg</image:loc>
       <image:title>도수 스노클링 다이빙 마스크 세트 포장 및 구성품</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://2upstairs.github.io/posts/browline-7.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/theme-browline.jpg</image:loc>
+      <image:title>단정하고 지적인 하금테 안경 7종 대표 썸네일</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-01-front.jpg</image:loc>
+      <image:title>CASTELBAJAC CAS 2068 블랙 실버 라운드 하금테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-01-side.jpg</image:loc>
+      <image:title>CASTELBAJAC CAS 2068 블랙 실버 라운드 하금테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-02-front.jpg</image:loc>
+      <image:title>SISLEY S-5030 블랙 골드 하금테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-02-side.jpg</image:loc>
+      <image:title>SISLEY S-5030 블랙 골드 하금테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-03-front.jpg</image:loc>
+      <image:title>Vincent by Classic V-1171 호피 앤틱 브론즈 하금테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-03-side.jpg</image:loc>
+      <image:title>Vincent by Classic V-1171 호피 앤틱 브론즈 하금테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-04-front.jpg</image:loc>
+      <image:title>NUDGE NU98 CO.BKSV 블랙 실버 다각형 하금테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-04-side.jpg</image:loc>
+      <image:title>NUDGE NU98 CO.BKSV 블랙 실버 다각형 하금테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-05-front.jpg</image:loc>
+      <image:title>NUDGE NU98 CO.BNDN 투명 그레이 브론즈 다각형 하금테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-05-side.jpg</image:loc>
+      <image:title>NUDGE NU98 CO.BNDN 투명 그레이 브론즈 다각형 하금테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-06-front.jpg</image:loc>
+      <image:title>VLING RS88079 C02 블랙 골드 스퀘어 하금테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-06-side.jpg</image:loc>
+      <image:title>VLING RS88079 C02 블랙 골드 스퀘어 하금테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-07-front.jpg</image:loc>
+      <image:title>VLING 블랙 건메탈 스퀘어 하금테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/browline-07-side.jpg</image:loc>
+      <image:title>VLING 블랙 건메탈 스퀘어 하금테 측면</image:title>
     </image:image>
   </url>
 </urlset>
