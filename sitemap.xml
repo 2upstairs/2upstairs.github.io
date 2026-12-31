@@ -7,17 +7,22 @@
   - 테마 03 상세(스타일 좋은 나인어코드 뿔테 6종): https://2upstairs.github.io/posts/nine-accord-6.html
   - 테마 04 상세(아레나 도수 수경 전문 판매점 · 스노클링 마스크까지): https://2upstairs.github.io/posts/arena-goggles.html
   - 테마 05 상세(단정하고 지적인 하금테 안경 7종): https://2upstairs.github.io/posts/browline-7.html
+  - 테마 06 상세(개성 있는 넛지 크라운판토 뿔테 6종): https://2upstairs.github.io/posts/nudge-crown-6.html
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://2upstairs.github.io/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://2upstairs.github.io/images/hero-banner.png</image:loc>
       <image:title>2층에안경 삼산본점 — 편안한 시야, 얼굴에 딱 맞는 안경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/theme-nudge-crown.jpg</image:loc>
+      <image:title>개성 있는 넛지 크라운판토 뿔테 6종 — 2층에안경 삼산본점</image:title>
     </image:image>
     <image:image>
       <image:loc>https://2upstairs.github.io/images/theme-bigsize.jpg</image:loc>
@@ -364,6 +369,64 @@
     <image:image>
       <image:loc>https://2upstairs.github.io/images/browline-07-side.jpg</image:loc>
       <image:title>VLING 블랙 건메탈 스퀘어 하금테 측면</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://2upstairs.github.io/posts/nudge-crown-6.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/theme-nudge-crown.jpg</image:loc>
+      <image:title>개성 있는 넛지 크라운판토 뿔테 6종 대표 썸네일</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/nudge-01-front.jpg</image:loc>
+      <image:title>NUDGE NU-165 CO.BL 클리어 블루 + 브라운 호피 크라운판토 뿔테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/nudge-01-side.jpg</image:loc>
+      <image:title>NUDGE NU-165 CO.BL 클리어 블루 + 브라운 호피 크라운판토 뿔테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/nudge-02-front.jpg</image:loc>
+      <image:title>NUDGE NU-165 CO.BN 클리어 베이지 + 브라운 호피 크라운판토 뿔테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/nudge-02-side.jpg</image:loc>
+      <image:title>NUDGE NU-165 CO.BN 클리어 베이지 + 브라운 호피 크라운판토 뿔테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/nudge-03-front.jpg</image:loc>
+      <image:title>NUDGE NU135 CO.BN 매트 크림 베이지 투톤 크라운판토 뿔테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/nudge-03-side.jpg</image:loc>
+      <image:title>NUDGE NU135 CO.BN 매트 크림 베이지 투톤 크라운판토 뿔테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/nudge-04-front.jpg</image:loc>
+      <image:title>NUDGE NU135 CO.GY 클리어 그레이 + 호피 크라운판토 뿔테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/nudge-04-side.jpg</image:loc>
+      <image:title>NUDGE NU135 CO.GY 클리어 그레이 + 호피 크라운판토 뿔테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/nudge-05-front.jpg</image:loc>
+      <image:title>NUDGE NU135 CO.GN 클리어 카키 그린 + 호피 크라운판토 뿔테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/nudge-05-side.jpg</image:loc>
+      <image:title>NUDGE NU135 CO.GN 클리어 카키 그린 + 호피 크라운판토 뿔테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/nudge-06-front.jpg</image:loc>
+      <image:title>NUDGE NU135 CO.BK 블랙 크라운판토 뿔테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/nudge-06-side.jpg</image:loc>
+      <image:title>NUDGE NU135 CO.BK 블랙 크라운판토 뿔테 측면</image:title>
     </image:image>
   </url>
 </urlset>
