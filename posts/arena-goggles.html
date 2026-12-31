@@ -5,13 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#FFD600" />
   <!-- Google tag (gtag.js) -->
+  <script>
+    (function () {
+      try {
+        var k = 'ga_exclude_2up';
+        var p = new URLSearchParams(window.location.search);
+        if (p.get('owner') === '1' || p.get('internal') === '1') {
+          localStorage.setItem(k, '1');
+        } else if (p.get('owner') === '0' || p.get('internal') === '0') {
+          localStorage.removeItem(k);
+        }
+        if (localStorage.getItem(k) === '1' || p.get('internal') === '1') {
+          window['ga-disable-G-34M6FBX68T'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-34M6FBX68T"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-34M6FBX68T');
+    if (!window['ga-disable-G-34M6FBX68T']) {
+      gtag('js', new Date());
+      gtag('config', 'G-34M6FBX68T');
+    }
   </script>
   <title>아레나 도수 수경 전문 판매점 · 스노클링 마스크까지 | 2층에안경 삼산본점</title>
   <meta name="description" content="아레나(arena) re:non 김서림 방지 도수 수경(AS5SGG62UZ, S-2.50 / S-3.50 / S-4.00 / S-6.00)과 좌우 도수 분리 도수 스노클링 다이빙 마스크 세트를 사진으로 소개합니다. 물속에서 또렷하게 보이도록 시력에 맞게 좌우 도수를 맞춰 드리는 인천 부평 삼산동 2층에안경 삼산본점." />

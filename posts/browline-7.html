@@ -5,13 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#FFD600" />
   <!-- Google tag (gtag.js) -->
+  <script>
+    (function () {
+      try {
+        var k = 'ga_exclude_2up';
+        var p = new URLSearchParams(window.location.search);
+        if (p.get('owner') === '1' || p.get('internal') === '1') {
+          localStorage.setItem(k, '1');
+        } else if (p.get('owner') === '0' || p.get('internal') === '0') {
+          localStorage.removeItem(k);
+        }
+        if (localStorage.getItem(k) === '1' || p.get('internal') === '1') {
+          window['ga-disable-G-34M6FBX68T'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-34M6FBX68T"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-34M6FBX68T');
+    if (!window['ga-disable-G-34M6FBX68T']) {
+      gtag('js', new Date());
+      gtag('config', 'G-34M6FBX68T');
+    }
   </script>
   <meta name="google-site-verification" content="ninvHxIS47Ke9C5rsRpYNSGCzb1f-PqDzGH-K6879bk" />
   <meta name="naver-site-verification" content="531a8e6ac5dc566225095f10906a892424ce156f" />

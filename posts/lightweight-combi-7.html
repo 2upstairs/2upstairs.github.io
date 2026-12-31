@@ -5,13 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#FFD600" />
   <!-- Google tag (gtag.js) -->
+  <script>
+    (function () {
+      try {
+        var k = 'ga_exclude_2up';
+        var p = new URLSearchParams(window.location.search);
+        if (p.get('owner') === '1' || p.get('internal') === '1') {
+          localStorage.setItem(k, '1');
+        } else if (p.get('owner') === '0' || p.get('internal') === '0') {
+          localStorage.removeItem(k);
+        }
+        if (localStorage.getItem(k) === '1' || p.get('internal') === '1') {
+          window['ga-disable-G-34M6FBX68T'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-34M6FBX68T"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-34M6FBX68T');
+    if (!window['ga-disable-G-34M6FBX68T']) {
+      gtag('js', new Date());
+      gtag('config', 'G-34M6FBX68T');
+    }
   </script>
   <title>초경량 콤비 안경 추천 7종 | 2층에안경 삼산본점</title>
   <meta name="description" content="가볍고 코눌림 덜한 β-티타늄·아세테이트 콤비 안경 7종 — WAVEON·briar·SERGIO ARMANI 콤비 프레임을 사진과 함께 모았습니다. 고르는 기준 3가지, 브랜드별 필터, 사진 클릭 시 크게 확대 보기. 인천 부평 삼산동 2층에안경 삼산본점." />
