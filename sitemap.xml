@@ -9,12 +9,13 @@
   - 테마 05 상세(단정하고 지적인 하금테 안경 7종): https://2upstairs.github.io/posts/browline-7.html
   - 테마 06 상세(개성 있는 넛지 크라운판토 뿔테 6종): https://2upstairs.github.io/posts/nudge-crown-6.html
   - 테마 07 상세(요즘 대세 긱시크 무드, 넛지 오벌·라운드 뿔테 5종): https://2upstairs.github.io/posts/nudge-geekchic-5.html
+  - 테마 08 상세(가성비 끝판왕! 29,000원 스타일 뿔테 6종 (T9 Tang9u)): https://2upstairs.github.io/posts/tang9u-6.html
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://2upstairs.github.io/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -28,6 +29,10 @@
     <image:image>
       <image:loc>https://2upstairs.github.io/images/theme-nudge-geekchic.jpg</image:loc>
       <image:title>요즘 대세 긱시크 무드, 넛지 오벌·라운드 뿔테 5종 — 2층에안경 삼산본점</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/theme-tang9u.jpg</image:loc>
+      <image:title>가성비 끝판왕! 29,000원 스타일 뿔테 6종 (T9 Tang9u) — 2층에안경 삼산본점</image:title>
     </image:image>
     <image:image>
       <image:loc>https://2upstairs.github.io/images/theme-bigsize.jpg</image:loc>
@@ -526,6 +531,64 @@
     <image:image>
       <image:loc>https://2upstairs.github.io/images/nudge-geek-05-detail.jpg</image:loc>
       <image:title>NUDGE NU104 COL.BL 투명 블루그린 라운드 뿔테 한쪽 각인</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://2upstairs.github.io/posts/tang9u-6.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/theme-tang9u.jpg</image:loc>
+      <image:title>가성비 끝판왕! 29,000원 스타일 뿔테 6종 (T9 Tang9u) 대표 썸네일</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/tang9u-01-front.jpg</image:loc>
+      <image:title>T9 Tang9u A-2133 블랙 라운드/보스턴 뿔테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/tang9u-01-side.jpg</image:loc>
+      <image:title>T9 Tang9u A-2133 블랙 라운드/보스턴 뿔테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/tang9u-02-front.jpg</image:loc>
+      <image:title>T9 Tang9u A-2138 클리어 올리브 라운드 뿔테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/tang9u-02-side.jpg</image:loc>
+      <image:title>T9 Tang9u A-2138 클리어 올리브 라운드 뿔테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/tang9u-03-front.jpg</image:loc>
+      <image:title>T9 Tang9u A-2138 호피 라운드 뿔테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/tang9u-03-side.jpg</image:loc>
+      <image:title>T9 Tang9u A-2138 호피 라운드 뿔테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/tang9u-04-front.jpg</image:loc>
+      <image:title>T9 Tang9u A-2137 클리어 샴페인 라운드 뿔테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/tang9u-04-side.jpg</image:loc>
+      <image:title>T9 Tang9u A-2137 클리어 샴페인 라운드 뿔테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/tang9u-05-front.jpg</image:loc>
+      <image:title>T9 Tang9u A-2135 블랙 키홀 브릿지 웰링턴 뿔테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/tang9u-05-side.jpg</image:loc>
+      <image:title>T9 Tang9u A-2135 블랙 키홀 브릿지 웰링턴 뿔테 측면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/tang9u-06-front.jpg</image:loc>
+      <image:title>T9 Tang9u A-2135 클리어 브라운 키홀 브릿지 웰링턴 뿔테 정면</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://2upstairs.github.io/images/tang9u-06-side.jpg</image:loc>
+      <image:title>T9 Tang9u A-2135 클리어 브라운 키홀 브릿지 웰링턴 뿔테 측면</image:title>
     </image:image>
   </url>
 </urlset>
